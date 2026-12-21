@@ -19,7 +19,7 @@
 
 Volte ao capítulo que estava lendo, abra uma edição em destaque ou percorra as prateleiras da biblioteca.
 
-![Home do Aurus Comic com Little Nemo em destaque, botões de leitura e favoritos e a prateleira Continuar lendo](docs/imagens/home.webp)
+![Home do Aurus Comic com X-Men #24 em destaque e o carrossel Preparação Guerras Secretas](docs/imagens/home.webp)
 
 O Aurus Comic roda no Windows e abre no navegador. Ele indexa as pastas do seu Google Drive, organiza as edições em uma biblioteca e abre PDFs, CBZs e CBRs no leitor. Favoritos, listas e progresso são guardados no SQLite da instalação.
 
@@ -29,27 +29,27 @@ O Aurus Comic roda no Windows e abre no navegador. Ele indexa as pastas do seu G
 
 Explore as pastas do acervo como coleções com capa. Abra um grupo para ver as edições que o compõem, ou navegue por personagens, sagas e seleções de leitura.
 
-![Coleções do Drive com busca e cartões ilustrados de Krazy Kat, Little Nemo e The Yellow Kid](docs/imagens/colecoes.webp)
+![Coleções do Aurus Comic com personagens, equipes, pastas do Drive e seleções como Quarteto Fantástico e Aranhaverso](docs/imagens/colecoes.webp)
 
 ### Minha lista
 
 Monte uma sequência de leitura na ordem em que adicionar as edições. Na própria lista, exporte para JSON e importe em outra instalação do Aurus com acesso ao mesmo acervo.
 
-![Minha Estante com a lista Domingos em quadrinhos, seis edições na ordem escolhida e os botões de importação e exportação JSON](docs/imagens/minha-lista.webp)
+![Minha Estante com a lista Preparação Guerras Secretas na ordem de leitura e os botões de importação e exportação JSON](docs/imagens/minha-lista.webp)
 
 ### Catálogo
 
 Navegue pela grade de edições, filtre por série e abra a ficha de uma HQ. Metadados de fontes como Grand Comics Database e Metron podem complementar datas, créditos e sinopses.
 
-![Catálogo de edições com filtro por série, capas de tiras históricas e identificação de cada edição](docs/imagens/catalogo.webp)
+![Catálogo filtrado pela série The Marvels com as capas e os números das edições](docs/imagens/catalogo.webp)
 
 ### Leitor
 
 Leia em rolagem vertical ou com duas páginas lado a lado. Ajuste o zoom, vá direto a uma página pela barra inferior e avance ou volte entre capítulos quando houver outra edição na sequência.
 
-![Leitor do Aurus Comic em páginas duplas com duas pranchas de Little Nemo e a barra de navegação na parte inferior](docs/imagens/leitor.webp)
+![Leitor do Aurus Comic aberto numa edição de Guerras Secretas em páginas duplas](docs/imagens/leitor.webp)
 
-*As capturas usam uma instalação de demonstração com tiras históricas em domínio público.* [Little Nemo, de Winsor McCay](https://commons.wikimedia.org/wiki/Category:Little_Nemo_in_Slumberland,_1905) · [Krazy Kat, de George Herriman](https://commons.wikimedia.org/wiki/File:Krazy_Kat_1916-04-30.jpg) · [The Yellow Kid, de Richard F. Outcault](https://commons.wikimedia.org/wiki/File:1896-11-08_Yellow_Kid.jpg)
+*As capturas mostram edições reais na interface do Aurus Comic. O perfil usado para a galeria foi criado separadamente, com uma lista que segue o roteiro editorial de Preparação Guerras Secretas.*
 
 ## Primeiros passos
 
