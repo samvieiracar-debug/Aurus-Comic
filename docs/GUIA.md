@@ -18,6 +18,8 @@ Crie `dados/pastas-drive.txt` dentro do projeto. Para cada pasta, copie o ID que
 
 A estante grava a chave localmente em `dados/credenciais/drive-api-key.txt` e inicia a importação. Acompanhe o andamento na mesma tela. Também é possível usar o script `scripts/Configurar-Chave-Drive.ps1` ou as variáveis `ESTANTEHQ_DRIVE_API_KEY_FILE` e `ESTANTEHQ_DRIVE_API_KEY`. As variáveis de ambiente têm prioridade sobre a configuração feita pelo navegador.
 
+![Painel de configuração do Google Drive com o campo de chave de API vazio e o botão Validar e conectar](imagens/configuracao.webp)
+
 ### OAuth para pastas privadas
 
 1. Ative a **Google Drive API** no projeto do Google Cloud.
